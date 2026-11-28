@@ -1,1 +1,195 @@
 
+<!DOCTYPE html>
+<html lang="ps" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Raza Khan Painda | رضا خان پاینده</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #222;
+    line-height: 1.9;
+}
+
+header {
+    background: #123c35;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin: 5px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+nav {
+    background: #092c27;
+    text-align: center;
+    padding: 15px 5px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #f5ce72;
+}
+
+.container {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+h2 {
+    color: #176354;
+}
+
+button {
+    background: #d5a83c;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+footer {
+    background: #123c35;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.english {
+    direction: ltr;
+    text-align: left;
+    display: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>رضا خان پاینده</h1>
+    <h2 style="color:#f5ce72;">Raza Khan Painda</h2>
+    <p>د لوی افغانستان مینه وال | د قلم او فکر ملګری</p>
+    <button onclick="changeLanguage()">English / پښتو</button>
+</header>
+
+<nav>
+    <a href="#about">زما په اړه</a>
+    <a href="#articles">مقالې</a>
+    <a href="#poetry">شعرونه</a>
+    <a href="#afghanistan">افغانستان</a>
+</nav>
+
+<div class="container">
+
+<section class="card" id="about">
+    <h2>زما په اړه</h2>
+
+    <div id="pashto">
+        <p>
+        زه رضا خان پاینده یم.
+        لیکوالي، ادبیات، تاریخ، سیاست او ټولنیز مسایل
+        زما د فکري بوختیا مهمې برخې دي.
+        </p>
+
+        <p>
+        زما باور دا دی چې قلم باید د حقیقت،
+        عدالت، پوهې او انساني ارزښتونو استازیتوب وکړي.
+        </p>
+    </div>
+
+    <div id="english" class="english">
+        <h2>About Me</h2>
+        <p>
+        I am Raza Khan Painda.
+        I am interested in literature, history,
+        politics and social issues.
+        </p>
+        <p>
+        I believe that the pen should represent
+        truth, justice, knowledge and human values.
+        </p>
+    </div>
+</section>
+
+<section class="card" id="articles">
+    <h2>زما مقالې او لیکنې</h2>
+    <p>
+    دلته به زما سیاسي، ټولنیزې، تاریخي
+    او فکري مقالې خپرېږي.
+    </p>
+</section>
+
+<section class="card" id="poetry">
+    <h2>شعرونه او ادبي لیکنې</h2>
+    <p>
+    دلته به زما شعرونه، ادبي ټوټې
+    او د زړه خبرې خپرېږي.
+    </p>
+</section>
+
+<section class="card" id="afghanistan">
+    <h2>افغانستان زما مینه</h2>
+    <p>
+    افغانستان زما د تاریخ، هویت،
+    کلتور او مینې کور دی.
+    د یوه روښانه او پرمختللي افغانستان
+    هیله لرم.
+    </p>
+</section>
+
+</div>
+
+<footer>
+    <p>زما د زړه په پاڼه دا نوم پاتې دی:</p>
+    <h3>رضا خان پاینده</h3>
+    <p>د لوی افغانستان مینه وال پاتې دی</p>
+    <p>© 2026 Raza Khan Painda</p>
+</footer>
+
+<script>
+function changeLanguage() {
+    let ps = document.getElementById("pashto");
+    let en = document.getElementById("english");
+
+    if (ps.style.display === "none") {
+        ps.style.display = "block";
+        en.style.display = "none";
+        document.body.dir = "rtl";
+    } else {
+        ps.style.display = "none";
+        en.style.display = "block";
+        document.body.dir = "ltr";
+    }
+}
+</script>
+
+</body>
+</html>
